@@ -41,10 +41,9 @@ data modeling, and a distinct frontend UI.
 
 ## Screenshots
 
-> _Add screenshots or a short GIF here after running the app locally —
-> `dashboard.png`, `expenses.png`, `budgets.png` land well in a portfolio repo._
-
----
+![Dashboard](screenshots/dashboard.png)
+![Expenses](screenshots/expenses.png)
+![Budgets](screenshots/budgets.png)
 
 ## Getting started
 
