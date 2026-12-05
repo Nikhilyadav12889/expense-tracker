@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-ink-950 bg-grain text-paper font-body antialiased;
+    background-size: 18px 18px;
+  }
+  ::selection {
+    @apply bg-gold-400/30 text-paper;
+  }
+}
+
+@layer components {
+  /* The "leader line" between a description and its amount — the
+     ledger/receipt signature motif used across the app. */
+  .leader {
+    @apply relative flex-1 mx-3 overflow-hidden;
+    border-bottom: 1px dotted theme("colors.ink.600");
+    height: 1em;
+    align-self: flex-end;
+  }
+
+  .card {
+    @apply bg-ink-900 border border-ink-700 rounded-xl;
+  }
+
+  .btn-primary {
+    @apply bg-gold-400 text-ink-950 font-display font-semibold rounded-lg px-4 py-2.5
+           hover:bg-gold-500 transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-ghost {
+    @apply border border-ink-600 text-paper font-medium rounded-lg px-4 py-2.5
+           hover:border-gold-400/50 hover:bg-ink-800 transition-colors;
+  }
+
+  .input {
+    @apply bg-ink-950 border border-ink-700 rounded-lg px-3.5 py-2.5 text-paper placeholder-muted
+           focus:outline-none focus:ring-1 focus:ring-gold-400 focus:border-gold-400 transition-colors w-full;
+  }
+}
